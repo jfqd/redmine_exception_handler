@@ -1,5 +1,0 @@
-gem 'exception_notification', '~> 4.0'
-
-group :test do
-  gem 'coveralls', :require => false
-end
