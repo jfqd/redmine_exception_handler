@@ -1,1 +1,1 @@
-gem 'exception_notification', '~> 4.5'
+gem 'exception_notification', '~> 5.0.1'

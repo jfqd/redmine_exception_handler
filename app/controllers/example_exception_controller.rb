@@ -1,5 +1,9 @@
 class ExampleExceptionController < ApplicationController
-  unloadable
+  begin
+    unloadable
+  rescue
+    # do nothing
+  end
 
   def index
     raise Exception, 'Example exception'
